@@ -1,0 +1,2 @@
+N:\C# Programming Bootcamp\SLR1Work\SLR1 Task 8\obj\Debug\SLR1 Task 8.csproj.AssemblyReference.cache
+N:\C# Programming Bootcamp\SLR1Work\SLR1 Task 8\obj\Debug\SLR1 Task 8.csproj.CoreCompileInputs.cache
