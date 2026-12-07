@@ -1,0 +1,8 @@
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\bin\Debug\SLR1 Task 1.exe.config
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\bin\Debug\SLR1 Task 1.exe
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\bin\Debug\SLR1 Task 1.pdb
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\obj\Debug\SLR1 Task 1.csproj.AssemblyReference.cache
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\obj\Debug\SLR1 Task 1.csproj.CoreCompileInputs.cache
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\obj\Debug\SLR1 Task 1.exe
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\obj\Debug\SLR1 Task 1.pdb
+\\HOME-2026-02\damtar26$\C# Programming Bootcamp\SLR1Work\SLR1 Task 1\obj\Debug\SLR1 Task 1.exe.config
