@@ -1,0 +1,8 @@
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\bin\Debug\SLR6 Task u7.exe.config
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\bin\Debug\SLR6 Task u7.exe
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\bin\Debug\SLR6 Task u7.pdb
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\obj\Debug\SLR6 Task u7.csproj.AssemblyReference.cache
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\obj\Debug\SLR6 Task u7.csproj.CoreCompileInputs.cache
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\obj\Debug\SLR6 Task u7.exe
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\obj\Debug\SLR6 Task u7.pdb
+N:\C# Programming Bootcamp\SLR6Work\SLR6 Task 7\obj\Debug\SLR6 Task u7.exe.config
