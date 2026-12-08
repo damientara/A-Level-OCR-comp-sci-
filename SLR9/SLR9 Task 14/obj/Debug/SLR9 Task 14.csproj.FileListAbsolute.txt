@@ -1,0 +1,7 @@
+C:\Users\HBullen\Documents\C# Bootcamp Programs\09_SLR9_Solutions\SLR9 Task 14\bin\Debug\SLR9 Task 14.exe.config
+C:\Users\HBullen\Documents\C# Bootcamp Programs\09_SLR9_Solutions\SLR9 Task 14\bin\Debug\SLR9 Task 14.exe
+C:\Users\HBullen\Documents\C# Bootcamp Programs\09_SLR9_Solutions\SLR9 Task 14\bin\Debug\SLR9 Task 14.pdb
+C:\Users\HBullen\Documents\C# Bootcamp Programs\09_SLR9_Solutions\SLR9 Task 14\obj\Debug\SLR9 Task 14.csproj.AssemblyReference.cache
+C:\Users\HBullen\Documents\C# Bootcamp Programs\09_SLR9_Solutions\SLR9 Task 14\obj\Debug\SLR9 Task 14.csproj.CoreCompileInputs.cache
+C:\Users\HBullen\Documents\C# Bootcamp Programs\09_SLR9_Solutions\SLR9 Task 14\obj\Debug\SLR9 Task 14.exe
+C:\Users\HBullen\Documents\C# Bootcamp Programs\09_SLR9_Solutions\SLR9 Task 14\obj\Debug\SLR9 Task 14.pdb
